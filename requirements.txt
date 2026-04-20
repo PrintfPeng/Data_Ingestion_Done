@@ -1,0 +1,40 @@
+# --- Core Web & API ---
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+python-dotenv
+termcolor
+
+# --- Data Handling ---
+pandas
+pydantic
+pydantic-settings
+openpyxl
+
+# --- AI & LLM ---
+openai
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-google-genai
+google-generativeai
+sentence-transformers
+chromadb
+litellm
+langchain-huggingface
+huggingface-hub
+
+# --- PDF & Image Processing ---
+pymupdf
+camelot-py[cv]
+opencv-python-headless
+Pillow
+docling
+easyocr
+beautifulsoup4
+lxml
+
+# --- NLP & Text Processing (Thai) ---
+pythainlp
